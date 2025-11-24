@@ -1,2 +1,3 @@
 # hello-world
-Project to create repo, create branch, commit, and merge pull request for CS 3377.0W2
+
+Hey my name is Sashank! I love to pkay sports like soccer, tennis, and football. My favorite food is pasta and my passion is Computer Science.
